@@ -1,0 +1,22 @@
+{
+  "id": "joker_quickdraw_quiver",
+  "name": "Quickdraw Quiver",
+  "author": "SiddheshCodes4554",
+  "pool": "level_end",
+  "weight": 2,
+  "description": "Archers shoot 40% faster but have 15% less range.",
+  "effects": [
+    {
+      "type": "buff",
+      "target": "archer",
+      "stat": "fire_rate",
+      "value": 1.4
+    },
+    {
+      "type": "buff",
+      "target": "archer",
+      "stat": "range",
+      "value": 0.85
+    }
+  ]
+}
